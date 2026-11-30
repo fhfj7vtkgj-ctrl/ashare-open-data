@@ -1,5 +1,5 @@
 {
-  "days_recorded": 11,
+  "days_recorded": 12,
   "days_with_signals": 9,
   "signals_total": 296,
   "avg_net_pct": 0.1661,
@@ -11,9 +11,9 @@
   "cost_to_gross_ratio": 0.0862,
   "rolling_5d": {
     "days_recorded": 5,
-    "signals": 105,
-    "mean_daily_net_pct": 0.2823,
-    "cost_to_positive_gross_ratio": 0.1157
+    "signals": 85,
+    "mean_daily_net_pct": 0.4857,
+    "cost_to_positive_gross_ratio": 0.1046
   },
   "strategy_status": "RESEARCH_ONLY",
   "hard_gate": "NO_NEW_POSITION_UNLESS_PILOT",
@@ -22,7 +22,7 @@
   "positive_days": 4,
   "window": [
     "2026-11-13",
-    "2026-11-27"
+    "2026-11-30"
   ],
   "verdict": "RESEARCH_ONLY"
 }
