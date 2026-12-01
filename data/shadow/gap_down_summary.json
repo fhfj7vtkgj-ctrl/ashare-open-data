@@ -1,28 +1,28 @@
 {
-  "days_recorded": 12,
-  "days_with_signals": 9,
-  "signals_total": 296,
-  "avg_net_pct": 0.1661,
-  "avg_excess_pct": -0.119,
-  "avg_gross_pct": 0.3301,
+  "days_recorded": 13,
+  "days_with_signals": 10,
+  "signals_total": 306,
+  "avg_net_pct": 0.1322,
+  "avg_excess_pct": -0.1238,
+  "avg_gross_pct": 0.2963,
   "avg_cost_pct": 0.164,
-  "avg_stress_cost_pct": 0.2487,
-  "avg_positive_gross_pct": 1.902,
-  "cost_to_gross_ratio": 0.0862,
+  "avg_stress_cost_pct": 0.2485,
+  "avg_positive_gross_pct": 1.9016,
+  "cost_to_gross_ratio": 0.0863,
   "rolling_5d": {
     "days_recorded": 5,
-    "signals": 85,
-    "mean_daily_net_pct": 0.4857,
-    "cost_to_positive_gross_ratio": 0.1046
+    "signals": 95,
+    "mean_daily_net_pct": 0.1464,
+    "cost_to_positive_gross_ratio": 0.1041
   },
   "strategy_status": "RESEARCH_ONLY",
   "hard_gate": "NO_NEW_POSITION_UNLESS_PILOT",
-  "day_mean_excess_pct": -0.1591,
-  "t_stat": -1.01,
+  "day_mean_excess_pct": -0.1698,
+  "t_stat": -1.2,
   "positive_days": 4,
   "window": [
     "2026-11-13",
-    "2026-11-30"
+    "2026-12-01"
   ],
   "verdict": "RESEARCH_ONLY"
 }

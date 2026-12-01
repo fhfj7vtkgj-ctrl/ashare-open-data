@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 15:20:01 +0800",
+  "generated_at": "2026-12-01 15:20:01 +0800",
   "files": [
     {
       "file": "data/daily/1991.csv.gz",
@@ -2542,6 +2542,16 @@
       "sha256": "ca2d9c362a9edbee"
     },
     {
+      "file": "data/daily/2026/2026-12-01.csv.gz",
+      "rows": 5028,
+      "range": [
+        "2026-12-01",
+        "2026-12-01"
+      ],
+      "bytes": 111953,
+      "sha256": "80c58e1daad354e4"
+    },
+    {
       "file": "data/minute/5m/2026-08-26.csv.gz",
       "rows": 1,
       "range": [
@@ -3172,6 +3182,16 @@
       "sha256": "fb0d42608f4cc836"
     },
     {
+      "file": "data/minute/5m/2026-12-01.csv.gz",
+      "rows": 6660,
+      "range": [
+        "2026-12-01 09:35:00",
+        "2026-12-01 15:00:00"
+      ],
+      "bytes": 132720,
+      "sha256": "0c1eb0a955ab62ae"
+    },
+    {
       "file": "data/minute/1m/2026-11-09.csv.gz",
       "rows": 11202,
       "range": [
@@ -3273,13 +3293,13 @@
     },
     {
       "file": "data/paper/equity_daily.csv",
-      "rows": 15,
+      "rows": 16,
       "range": [
         "2026-11-16",
-        "2026-11-30"
+        "2026-12-01"
       ],
-      "bytes": 796,
-      "sha256": "237ff817f3a765d4"
+      "bytes": 845,
+      "sha256": "6d7acfdca50a944e"
     },
     {
       "file": "data/paper/trades.csv",
@@ -3304,8 +3324,8 @@
     {
       "file": "data/symbols.csv",
       "rows": 7277,
-      "bytes": 164264,
-      "sha256": "49f280616b63f263"
+      "bytes": 164263,
+      "sha256": "b55e05115ee6a108"
     },
     {
       "file": "data/reviews/",
@@ -3315,9 +3335,9 @@
     },
     {
       "file": "data/shadow/gap_down.jsonl",
-      "rows": 12,
-      "bytes": 82646,
-      "sha256": "b75d438d5eeaf9aa"
+      "rows": 13,
+      "bytes": 85649,
+      "sha256": "2b83989c1ecb28f2"
     },
     {
       "file": "data/research/factor_zoo_2022_2026.json",
@@ -3404,6 +3424,6 @@
       "sha256": "8298c6c6a21a4ecf"
     }
   ],
-  "total_bytes": 136360578,
-  "total_rows": 6181880
+  "total_bytes": 136608302,
+  "total_rows": 6193570
 }
