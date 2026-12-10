@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 15:20:01 +0800",
+  "generated_at": "2026-12-10 15:20:01 +0800",
   "files": [
     {
       "file": "data/daily/1991.csv.gz",
@@ -2602,6 +2602,26 @@
       "sha256": "c94976ee5e916733"
     },
     {
+      "file": "data/daily/2026/2026-12-09.csv.gz",
+      "rows": 5032,
+      "range": [
+        "2026-12-09",
+        "2026-12-09"
+      ],
+      "bytes": 110971,
+      "sha256": "8543fec549d16ecc"
+    },
+    {
+      "file": "data/daily/2026/2026-12-10.csv.gz",
+      "rows": 5032,
+      "range": [
+        "2026-12-10",
+        "2026-12-10"
+      ],
+      "bytes": 111504,
+      "sha256": "1129a513928ccef9"
+    },
+    {
       "file": "data/minute/5m/2026-08-26.csv.gz",
       "rows": 1,
       "range": [
@@ -3283,13 +3303,33 @@
     },
     {
       "file": "data/minute/5m/2026-12-08.csv.gz",
-      "rows": 6866,
+      "rows": 6868,
       "range": [
         "2026-12-08 09:35:00",
         "2026-12-08 15:00:00"
       ],
-      "bytes": 135560,
-      "sha256": "52c308509a9100f7"
+      "bytes": 135647,
+      "sha256": "ae12c4747035ed70"
+    },
+    {
+      "file": "data/minute/5m/2026-12-09.csv.gz",
+      "rows": 6815,
+      "range": [
+        "2026-12-09 09:35:00",
+        "2026-12-09 15:00:00"
+      ],
+      "bytes": 133031,
+      "sha256": "83b72e32fbe76455"
+    },
+    {
+      "file": "data/minute/5m/2026-12-10.csv.gz",
+      "rows": 6868,
+      "range": [
+        "2026-12-10 09:35:00",
+        "2026-12-10 15:00:00"
+      ],
+      "bytes": 135890,
+      "sha256": "860e3814efdda88f"
     },
     {
       "file": "data/minute/1m/2026-11-09.csv.gz",
@@ -3422,14 +3462,24 @@
       "sha256": "76f935654c7b8bcd"
     },
     {
+      "file": "data/minute/1m/2026-12-09.csv.gz",
+      "rows": 10,
+      "range": [
+        "2026-12-09 09:29:00",
+        "2026-12-09 09:38:00"
+      ],
+      "bytes": 212,
+      "sha256": "2c10fc2708352d33"
+    },
+    {
       "file": "data/paper/equity_daily.csv",
-      "rows": 23,
+      "rows": 25,
       "range": [
         "2026-11-16",
-        "2026-12-08"
+        "2026-12-10"
       ],
-      "bytes": 1188,
-      "sha256": "bf67a5e1234678d1"
+      "bytes": 1286,
+      "sha256": "79493cea7fd63d88"
     },
     {
       "file": "data/paper/trades.csv",
@@ -3454,8 +3504,8 @@
     {
       "file": "data/symbols.csv",
       "rows": 7280,
-      "bytes": 164317,
-      "sha256": "ea3c4c8d8220a4b0"
+      "bytes": 164318,
+      "sha256": "65720349b462ca82"
     },
     {
       "file": "data/reviews/",
@@ -3465,9 +3515,9 @@
     },
     {
       "file": "data/shadow/gap_down.jsonl",
-      "rows": 18,
-      "bytes": 89029,
-      "sha256": "5f3b8374b849f99b"
+      "rows": 20,
+      "bytes": 90970,
+      "sha256": "edc65120a4dd081f"
     },
     {
       "file": "data/research/factor_zoo_2022_2026.json",
@@ -3554,6 +3604,6 @@
       "sha256": "8298c6c6a21a4ecf"
     }
   ],
-  "total_bytes": 137954725,
-  "total_rows": 6261062
+  "total_bytes": 138448460,
+  "total_rows": 6284825
 }
