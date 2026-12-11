@@ -1,5 +1,5 @@
 {
-  "days_recorded": 20,
+  "days_recorded": 21,
   "days_with_signals": 13,
   "signals_total": 318,
   "avg_net_pct": 0.148,
@@ -22,7 +22,7 @@
   "positive_days": 5,
   "window": [
     "2026-11-13",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "verdict": "RESEARCH_ONLY"
 }
