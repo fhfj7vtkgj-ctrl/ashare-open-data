@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 15:20:01 +0800",
+  "generated_at": "2026-12-15 15:20:01 +0800",
   "files": [
     {
       "file": "data/daily/1991.csv.gz",
@@ -2642,6 +2642,16 @@
       "sha256": "132c645dd19415ed"
     },
     {
+      "file": "data/daily/2026/2026-12-15.csv.gz",
+      "rows": 5030,
+      "range": [
+        "2026-12-15",
+        "2026-12-15"
+      ],
+      "bytes": 111150,
+      "sha256": "aa6dcc0a2d6985b9"
+    },
+    {
       "file": "data/minute/5m/2026-08-26.csv.gz",
       "rows": 1,
       "range": [
@@ -3372,6 +3382,16 @@
       "sha256": "f883cc8349dc62c1"
     },
     {
+      "file": "data/minute/5m/2026-12-15.csv.gz",
+      "rows": 6847,
+      "range": [
+        "2026-12-15 09:35:00",
+        "2026-12-15 15:00:00"
+      ],
+      "bytes": 131117,
+      "sha256": "c7108be339eef228"
+    },
+    {
       "file": "data/minute/1m/2026-11-09.csv.gz",
       "rows": 11202,
       "range": [
@@ -3513,13 +3533,13 @@
     },
     {
       "file": "data/paper/equity_daily.csv",
-      "rows": 29,
+      "rows": 30,
       "range": [
         "2026-11-16",
-        "2026-12-14"
+        "2026-12-15"
       ],
-      "bytes": 1482,
-      "sha256": "b6b1004c65c31664"
+      "bytes": 1531,
+      "sha256": "9dd53a20445b0b39"
     },
     {
       "file": "data/paper/trades.csv",
@@ -3545,7 +3565,7 @@
       "file": "data/symbols.csv",
       "rows": 7281,
       "bytes": 164340,
-      "sha256": "de458727255a1e69"
+      "sha256": "b2db70db37ec39ec"
     },
     {
       "file": "data/reviews/",
@@ -3555,9 +3575,9 @@
     },
     {
       "file": "data/shadow/gap_down.jsonl",
-      "rows": 22,
-      "bytes": 91570,
-      "sha256": "94bbfee4081d40b0"
+      "rows": 23,
+      "bytes": 92941,
+      "sha256": "585b55cacedbce5a"
     },
     {
       "file": "data/research/factor_zoo_2022_2026.json",
@@ -3644,6 +3664,6 @@
       "sha256": "8298c6c6a21a4ecf"
     }
   ],
-  "total_bytes": 138953727,
-  "total_rows": 6309623
+  "total_bytes": 139197414,
+  "total_rows": 6321502
 }
