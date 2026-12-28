@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 15:20:01 +0800",
+  "generated_at": "2026-12-28 15:20:03 +0800",
   "files": [
     {
       "file": "data/daily/1991.csv.gz",
@@ -2732,6 +2732,16 @@
       "sha256": "69a8d11d8126525e"
     },
     {
+      "file": "data/daily/2026/2026-12-28.csv.gz",
+      "rows": 5023,
+      "range": [
+        "2026-12-28",
+        "2026-12-28"
+      ],
+      "bytes": 110450,
+      "sha256": "c1ab31ee6d689b70"
+    },
+    {
       "file": "data/minute/5m/2026-08-26.csv.gz",
       "rows": 1,
       "range": [
@@ -3333,223 +3343,233 @@
     },
     {
       "file": "data/minute/5m/2026-11-26.csv.gz",
-      "rows": 7176,
+      "rows": 7190,
       "range": [
         "2026-11-26 09:35:00",
         "2026-11-26 15:00:00"
       ],
-      "bytes": 140655,
-      "sha256": "660e3f52c458398a"
+      "bytes": 140911,
+      "sha256": "bb5041c1827fe1a5"
     },
     {
       "file": "data/minute/5m/2026-11-27.csv.gz",
-      "rows": 7238,
+      "rows": 7286,
       "range": [
         "2026-11-27 09:35:00",
         "2026-11-27 15:00:00"
       ],
-      "bytes": 146857,
-      "sha256": "720d3adfd1cb9161"
+      "bytes": 147678,
+      "sha256": "b8771781ca3bf3fd"
     },
     {
       "file": "data/minute/5m/2026-11-30.csv.gz",
-      "rows": 7224,
+      "rows": 7272,
       "range": [
         "2026-11-30 09:35:00",
         "2026-11-30 15:00:00"
       ],
-      "bytes": 144150,
-      "sha256": "37e217fd6d560746"
+      "bytes": 145049,
+      "sha256": "246adfd660fe36a7"
     },
     {
       "file": "data/minute/5m/2026-12-01.csv.gz",
-      "rows": 7209,
+      "rows": 7257,
       "range": [
         "2026-12-01 09:35:00",
         "2026-12-01 15:00:00"
       ],
-      "bytes": 142683,
-      "sha256": "3fd797a18b30f01a"
+      "bytes": 143608,
+      "sha256": "8636a69c75054272"
     },
     {
       "file": "data/minute/5m/2026-12-02.csv.gz",
-      "rows": 7177,
+      "rows": 7225,
       "range": [
         "2026-12-02 09:35:00",
         "2026-12-02 15:00:00"
       ],
-      "bytes": 140614,
-      "sha256": "6d39cf5ea06be82d"
+      "bytes": 141505,
+      "sha256": "ef30c8a8b2971d8b"
     },
     {
       "file": "data/minute/5m/2026-12-03.csv.gz",
-      "rows": 7173,
+      "rows": 7221,
       "range": [
         "2026-12-03 09:35:00",
         "2026-12-03 15:00:00"
       ],
-      "bytes": 138285,
-      "sha256": "c120738e4ae2ac53"
+      "bytes": 139156,
+      "sha256": "3d239f21e4201ab4"
     },
     {
       "file": "data/minute/5m/2026-12-04.csv.gz",
-      "rows": 7225,
+      "rows": 7273,
       "range": [
         "2026-12-04 09:35:00",
         "2026-12-04 15:00:00"
       ],
-      "bytes": 146545,
-      "sha256": "20c7ea571f5caa84"
+      "bytes": 147486,
+      "sha256": "93357cbddbd8b4c9"
     },
     {
       "file": "data/minute/5m/2026-12-07.csv.gz",
-      "rows": 7196,
+      "rows": 7244,
       "range": [
         "2026-12-07 09:35:00",
         "2026-12-07 15:00:00"
       ],
-      "bytes": 142610,
-      "sha256": "723dca6389971ca8"
+      "bytes": 143474,
+      "sha256": "07ab92d2482776b3"
     },
     {
       "file": "data/minute/5m/2026-12-08.csv.gz",
-      "rows": 7202,
+      "rows": 7250,
       "range": [
         "2026-12-08 09:35:00",
         "2026-12-08 15:00:00"
       ],
-      "bytes": 141642,
-      "sha256": "517dea0721f0cc10"
+      "bytes": 142488,
+      "sha256": "cb11f152ec4a8d99"
     },
     {
       "file": "data/minute/5m/2026-12-09.csv.gz",
-      "rows": 7149,
+      "rows": 7197,
       "range": [
         "2026-12-09 09:35:00",
         "2026-12-09 15:00:00"
       ],
-      "bytes": 138998,
-      "sha256": "45e990be5002cb8c"
+      "bytes": 139564,
+      "sha256": "96a6d84a7405a577"
     },
     {
       "file": "data/minute/5m/2026-12-10.csv.gz",
-      "rows": 7204,
+      "rows": 7252,
       "range": [
         "2026-12-10 09:35:00",
         "2026-12-10 15:00:00"
       ],
-      "bytes": 141824,
-      "sha256": "1b8a7e02db2a6557"
+      "bytes": 142781,
+      "sha256": "7bb76e498011763d"
     },
     {
       "file": "data/minute/5m/2026-12-11.csv.gz",
-      "rows": 7171,
+      "rows": 7219,
       "range": [
         "2026-12-11 09:35:00",
         "2026-12-11 15:00:00"
       ],
-      "bytes": 139561,
-      "sha256": "2e297196b19115da"
+      "bytes": 140525,
+      "sha256": "9ae55f3b44479ead"
     },
     {
       "file": "data/minute/5m/2026-12-14.csv.gz",
-      "rows": 7159,
+      "rows": 7207,
       "range": [
         "2026-12-14 09:35:00",
         "2026-12-14 15:00:00"
       ],
-      "bytes": 137668,
-      "sha256": "0d323f89647feccd"
+      "bytes": 138604,
+      "sha256": "b8c6c146bdf09661"
     },
     {
       "file": "data/minute/5m/2026-12-15.csv.gz",
-      "rows": 7133,
+      "rows": 7181,
       "range": [
         "2026-12-15 09:35:00",
         "2026-12-15 15:00:00"
       ],
-      "bytes": 136402,
-      "sha256": "ca4f2245b07a6765"
+      "bytes": 137313,
+      "sha256": "604575918613816e"
     },
     {
       "file": "data/minute/5m/2026-12-16.csv.gz",
-      "rows": 7115,
+      "rows": 7163,
       "range": [
         "2026-12-16 09:35:00",
         "2026-12-16 15:00:00"
       ],
-      "bytes": 136581,
-      "sha256": "6cddfccdf267da74"
+      "bytes": 137532,
+      "sha256": "ed1a813c5efb2b83"
     },
     {
       "file": "data/minute/5m/2026-12-17.csv.gz",
-      "rows": 7136,
+      "rows": 7184,
       "range": [
         "2026-12-17 09:35:00",
         "2026-12-17 15:00:00"
       ],
-      "bytes": 133258,
-      "sha256": "380c174d50aceb9a"
+      "bytes": 134096,
+      "sha256": "e7c99c796bcd048a"
     },
     {
       "file": "data/minute/5m/2026-12-18.csv.gz",
-      "rows": 7130,
+      "rows": 7178,
       "range": [
         "2026-12-18 09:35:00",
         "2026-12-18 15:00:00"
       ],
-      "bytes": 135237,
-      "sha256": "7a3149720de68b0e"
+      "bytes": 136110,
+      "sha256": "f566ba2f65a71ef8"
     },
     {
       "file": "data/minute/5m/2026-12-21.csv.gz",
-      "rows": 7109,
+      "rows": 7157,
       "range": [
         "2026-12-21 09:35:00",
         "2026-12-21 15:00:00"
       ],
-      "bytes": 132206,
-      "sha256": "491b470bbce272bb"
+      "bytes": 133065,
+      "sha256": "8e639b0eb2068813"
     },
     {
       "file": "data/minute/5m/2026-12-22.csv.gz",
-      "rows": 7149,
+      "rows": 7197,
       "range": [
         "2026-12-22 09:35:00",
         "2026-12-22 15:00:00"
       ],
-      "bytes": 137652,
-      "sha256": "eac0e97d4b1814a5"
+      "bytes": 138551,
+      "sha256": "f94db42b5a2e288c"
     },
     {
       "file": "data/minute/5m/2026-12-23.csv.gz",
-      "rows": 7147,
+      "rows": 7195,
       "range": [
         "2026-12-23 09:35:00",
         "2026-12-23 15:00:00"
       ],
-      "bytes": 138212,
-      "sha256": "33706084ac8f5022"
+      "bytes": 139110,
+      "sha256": "2e0b19a8eceef001"
     },
     {
       "file": "data/minute/5m/2026-12-24.csv.gz",
-      "rows": 7083,
+      "rows": 7131,
       "range": [
         "2026-12-24 09:35:00",
         "2026-12-24 15:00:00"
       ],
-      "bytes": 132209,
-      "sha256": "0e0199d5794648f0"
+      "bytes": 133140,
+      "sha256": "d5462ce2795eea05"
     },
     {
       "file": "data/minute/5m/2026-12-25.csv.gz",
-      "rows": 7099,
+      "rows": 7147,
       "range": [
         "2026-12-25 09:35:00",
         "2026-12-25 15:00:00"
       ],
-      "bytes": 134575,
-      "sha256": "7d4ffb2a7c430534"
+      "bytes": 135483,
+      "sha256": "425a744bc3109020"
+    },
+    {
+      "file": "data/minute/5m/2026-12-28.csv.gz",
+      "rows": 7123,
+      "range": [
+        "2026-12-28 09:35:00",
+        "2026-12-28 15:00:00"
+      ],
+      "bytes": 135316,
+      "sha256": "7df133791b26cf4c"
     },
     {
       "file": "data/minute/1m/2026-11-09.csv.gz",
@@ -3693,13 +3713,13 @@
     },
     {
       "file": "data/paper/equity_daily.csv",
-      "rows": 40,
+      "rows": 43,
       "range": [
         "2026-11-16",
-        "2026-12-25"
+        "2026-12-28"
       ],
-      "bytes": 2021,
-      "sha256": "a6306d0e3652c547"
+      "bytes": 2168,
+      "sha256": "15747a91bbb60504"
     },
     {
       "file": "data/paper/trades.csv",
@@ -3724,8 +3744,8 @@
     {
       "file": "data/symbols.csv",
       "rows": 7284,
-      "bytes": 164393,
-      "sha256": "881cb2615cf0c7f8"
+      "bytes": 164394,
+      "sha256": "e0c7fa8c7e020824"
     },
     {
       "file": "data/reviews/",
@@ -3735,9 +3755,9 @@
     },
     {
       "file": "data/shadow/gap_down.jsonl",
-      "rows": 29,
-      "bytes": 95550,
-      "sha256": "ddf378e420c2a4c2"
+      "rows": 30,
+      "bytes": 95850,
+      "sha256": "933beb5f37c462a5"
     },
     {
       "file": "data/research/factor_zoo_2022_2026.json",
@@ -3820,10 +3840,10 @@
     {
       "file": "code/open_data_github.py",
       "rows": null,
-      "bytes": 9861,
-      "sha256": "8298c6c6a21a4ecf"
+      "bytes": 10265,
+      "sha256": "dd19c5829a414d60"
     }
   ],
-  "total_bytes": 141270343,
-  "total_rows": 6424306
+  "total_bytes": 141535766,
+  "total_rows": 6437478
 }

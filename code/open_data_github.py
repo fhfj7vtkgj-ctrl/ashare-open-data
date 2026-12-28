@@ -213,9 +213,18 @@ def main() -> int:
         print(json.dumps({"ok": False, "errors": errors[:10]}, ensure_ascii=False, indent=2))
         return 1
 
-    # 2) 整树快照（不再挂 base_tree：远端多余文件自动删除）
-    entries = [{"path": k, "mode": "100644", "type": "blob", "sha": shas[k]} for k in sorted(shas)]
-    st, tree = _req(f"/repos/{login}/{REPO_NAME}/git/trees", "POST", {"tree": entries}, timeout=300)
+    # 2) 增量树：在远端 head 上只提交变化项和删除项，避免整树 API 超时。
+    if head:
+        entries = [{"path": k, "mode": "100644", "type": "blob", "sha": shas[k]}
+                   for k in sorted(changed)]
+        entries += [{"path": k, "mode": "100644", "type": "blob", "sha": None}
+                    for k in deleted]
+        tree_payload = {"base_tree": head, "tree": entries}
+    else:
+        entries = [{"path": k, "mode": "100644", "type": "blob", "sha": shas[k]}
+                   for k in sorted(shas)]
+        tree_payload = {"tree": entries}
+    st, tree = _req(f"/repos/{login}/{REPO_NAME}/git/trees", "POST", tree_payload, timeout=300)
     if st != 201:
         print(json.dumps({"ok": False, "step": "tree", "status": st, "resp": tree},
                          ensure_ascii=False, indent=2))
