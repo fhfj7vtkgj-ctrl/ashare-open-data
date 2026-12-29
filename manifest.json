@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 15:20:03 +0800",
+  "generated_at": "2026-12-29 15:20:01 +0800",
   "files": [
     {
       "file": "data/daily/1991.csv.gz",
@@ -2742,6 +2742,16 @@
       "sha256": "c1ab31ee6d689b70"
     },
     {
+      "file": "data/daily/2026/2026-12-29.csv.gz",
+      "rows": 5024,
+      "range": [
+        "2026-12-29",
+        "2026-12-29"
+      ],
+      "bytes": 110704,
+      "sha256": "4fdf6d5db5d6306b"
+    },
+    {
       "file": "data/minute/5m/2026-08-26.csv.gz",
       "rows": 1,
       "range": [
@@ -3563,13 +3573,23 @@
     },
     {
       "file": "data/minute/5m/2026-12-28.csv.gz",
-      "rows": 7123,
+      "rows": 7127,
       "range": [
         "2026-12-28 09:35:00",
         "2026-12-28 15:00:00"
       ],
-      "bytes": 135316,
-      "sha256": "7df133791b26cf4c"
+      "bytes": 135412,
+      "sha256": "f421efa1b5614580"
+    },
+    {
+      "file": "data/minute/5m/2026-12-29.csv.gz",
+      "rows": 7117,
+      "range": [
+        "2026-12-29 09:35:00",
+        "2026-12-29 15:00:00"
+      ],
+      "bytes": 134487,
+      "sha256": "e0ad0bf91b8be480"
     },
     {
       "file": "data/minute/1m/2026-11-09.csv.gz",
@@ -3713,13 +3733,13 @@
     },
     {
       "file": "data/paper/equity_daily.csv",
-      "rows": 43,
+      "rows": 44,
       "range": [
         "2026-11-16",
-        "2026-12-28"
+        "2026-12-29"
       ],
-      "bytes": 2168,
-      "sha256": "15747a91bbb60504"
+      "bytes": 2217,
+      "sha256": "a3ea355260f240cf"
     },
     {
       "file": "data/paper/trades.csv",
@@ -3744,8 +3764,8 @@
     {
       "file": "data/symbols.csv",
       "rows": 7284,
-      "bytes": 164394,
-      "sha256": "e0c7fa8c7e020824"
+      "bytes": 164395,
+      "sha256": "89fc79a05b1a4f5c"
     },
     {
       "file": "data/reviews/",
@@ -3755,9 +3775,9 @@
     },
     {
       "file": "data/shadow/gap_down.jsonl",
-      "rows": 30,
-      "bytes": 95850,
-      "sha256": "933beb5f37c462a5"
+      "rows": 31,
+      "bytes": 96150,
+      "sha256": "bafb0aa1b77e94b6"
     },
     {
       "file": "data/research/factor_zoo_2022_2026.json",
@@ -3844,6 +3864,6 @@
       "sha256": "dd19c5829a414d60"
     }
   ],
-  "total_bytes": 141535766,
-  "total_rows": 6437478
+  "total_bytes": 141781403,
+  "total_rows": 6449625
 }
